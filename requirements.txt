@@ -1,0 +1,9 @@
+langchain
+langchain_community
+langchain-huggingface
+python-dotenv
+beautifulsoup4
+transformers
+google-search-results
+langchain-google-genai
+langchain-tavily
